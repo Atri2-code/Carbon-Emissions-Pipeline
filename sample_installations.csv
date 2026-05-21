@@ -1,0 +1,11 @@
+installation_id,uprn,address_line_1,postcode,local_authority,region,measure_type,floor_area_m2,baseline_epc_rating,installation_date,installer_id,scheme_code,created_at
+INS0001,123456001,1 Oak Street,SW1A 1AA,Westminster,London,cavity_wall_insulation,85.0,E,2024-03-15,INST001,ECO4,2024-03-15T10:00:00
+INS0002,123456002,2 Birch Lane,M1 1AB,Manchester,North West,loft_insulation,110.5,F,2024-04-02,INST002,ECO4,2024-04-02T11:30:00
+INS0003,123456003,3 Elm Road,LS1 1BA,Leeds,Yorkshire,air_source_heat_pump,95.0,G,2024-04-18,INST001,GBIS,2024-04-18T09:15:00
+INS0004,123456004,4 Pine Close,B1 1BB,Birmingham,West Midlands,solid_wall_insulation,130.0,E,2024-05-10,INST003,ECO4,2024-05-10T14:00:00
+INS0005,123456005,5 Maple Drive,BS1 1BC,Bristol,South West,solar_pv,78.5,D,2024-05-22,INST002,GBIS,2024-05-22T16:45:00
+INS0006,,6 Ash Avenue,NG1 1BD,Nottingham,East Midlands,loft_insulation,92.0,F,2024-06-01,INST001,ECO4,2024-06-01T08:00:00
+INS0007,123456007,7 Cedar Way,EX1 1BE,Exeter,South West,cavity_wall_insulation,88.0,Z,2024-06-15,INST003,ECO4,2024-06-15T10:30:00
+INS0008,123456008,8 Willow Court,NE1 1BF,Newcastle,North East,double_glazing,105.0,E,2024-07-03,INST002,GBIS,2024-07-03T13:00:00
+INS0009,123456009,9 Hazel Grove,L1 1BG,Liverpool,North West,air_source_heat_pump,140.0,G,2024-07-20,INST001,ECO4,2024-07-20T11:00:00
+INS0010,123456010,10 Rowan Place,S1 1BH,Sheffield,Yorkshire,loft_insulation,72.0,D,2024-08-05,INST003,ECO4,2024-08-05T09:45:00
